@@ -19,5 +19,7 @@ The current 18F team consists of:
 * Glenn Grieves
 * Elizabeth Ayer
 
-## [The MES Health Tracker](https://github.com/18F/cms-oversight/wiki/About-the-MES-Health-Tracker)
+## What we're building
+
+### [The MES Health Tracker](https://github.com/18F/cms-oversight/wiki/About-the-MES-Health-Tracker)
 We are developing a standard approach to **continuously assess and visualize the health of states’ Medicaid Enterprise Systems (MES)** and the individual components that comprise them, to **empower CMS to make consistent and informed decisions** about when & where to direct technical assistance & future investment to measurably improve outcomes for Medicaid beneficiaries, providers, and administrators.
