@@ -1,5 +1,6 @@
-# Prototyping and research round 1
-Short description of what we were trying to do.
+# Round 1: Testing MES Health Tracker V1 (March & April 2020)
+[Short description of what we were trying to do.]
 
-* Workshop plan
-* Findings and recommendations
+* Research/workshop plan
+* Observations & insights
+* Next steps
