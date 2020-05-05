@@ -26,3 +26,7 @@ We are currently partnering with CMS State Officers to prototype and test:
 
 Once we validate an initial MVP of the above with CMS, we plan to pilot it with a small subset of states & State Officers to test & iterate before rolling out more widely. 
 
+## Prototyping and research round 1
+Short description of what we were trying to do. 
+* Workshop plan
+* Findings and recommendations 
