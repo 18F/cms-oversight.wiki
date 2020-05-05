@@ -20,9 +20,9 @@ We want to create a world where:
 ## Our approach
 We are currently partnering with CMS State Officers to prototype and test:
 
-a simple framework for visualizing systems and system health consistently; and
-a consistent rubric and methodology for assessing state system/project health that’s outcomes-driven and bakes in best practices; 
-a training/onboarding methodology to enable states & State Officers to successfully integrate these two tools into their everyday workflow.
+* a simple framework for visualizing systems and system health consistently; and
+* a consistent rubric and methodology for assessing state system/project health that’s outcomes-driven and bakes in best practices; 
+* a training/onboarding methodology to enable states & State Officers to successfully integrate these two tools into their everyday workflow.
 
 Once we validate an initial MVP of the above with CMS, we plan to pilot it with a small subset of states & State Officers to test & iterate before rolling out more widely. 
 
