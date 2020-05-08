@@ -42,3 +42,5 @@ It also feels important to **begin building out a rubric to back up the red/yell
 * Know what types of signals indicate that a given effort is red, yellow or green
 * Know where to look for for those signals 
 * Know how to proceed when a given effort is marked yellow or red
+
+In addition to this summary, we also created a [more detailed breakdown of our findings :lock:](https://docs.google.com/document/d/1UCySumqG_FO0gXgAHbFHFwjDdNk4bAhN_myJlL4dBC0/edit?usp=sharing). 
