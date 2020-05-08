@@ -1,6 +1,9 @@
 # Round 1: Testing MES Health Tracker V1 (March & April 2020)
 ## Research goal
 Our goal was to test a simple visual to capture health, relationships, and investment in a Medicaid Enterprise System (MES) to supplement existing data sources, based on a framework of depicting different systems and modules as “circles within circles.”
+<p align="center">
+<img src="https://github.com/18F/cms-oversight/blob/master/circles_examples.png" width="50%" alt="Example circle diagrams of state Medicaid Enterprise Systems. These diagrams do not depict any particular state.">
+</p>
 
 Our hypothesis was that creating a diagram that depicts **the relationships, investment, and health of the MES system** will help **State Officers and DSG leadership** quickly identify which components DSG should keep an eye on or do more research into.
 
