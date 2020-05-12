@@ -19,7 +19,7 @@ We tested this in two rounds of one-hour Mural workshops with six CMS State Offi
 
 During the first round of workshops, we provided some pre-filled, generic components and little guidance on where to pull additional data from. The workshop was focused on State Officers creating the diagrams. 
 
-During the second round, we pulled data from states’ Master Detailed Budget Tables (MDBT) and prepared the diagrams for the State Officers in advance. The workshop was focused on the accuracy of the diagram and the health of the system. 
+During the second round, we pulled data from states’ Medicaid Detailed Budget Tables (MDBT) and prepared the diagrams for the State Officers in advance. The workshop was focused on the accuracy of the diagram and the health of the system. 
 
 
 ## Summary
