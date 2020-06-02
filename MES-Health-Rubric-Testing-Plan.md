@@ -1,4 +1,4 @@
-# Major goals of health work overall
+## Major goals of health work overall
 
 **Consistency** - creating consistency in expectations across SOs in how states are assessed
 
@@ -6,7 +6,7 @@
 
 **Capturing** - capturing these assessments to make health information visible across SOs/states
 
-# Our hypotheses
+## Our hypotheses
 
 If **SOs have a rubric** that outlines what red/yellow/green looks like when it comes to IT improvement efforts, **they will be able to identify where a state needs more support and what support is needed**. We will know this is true when: 
 * SOs report they are better able to identify potential issues in a timely way and intervene appropriately
@@ -24,9 +24,9 @@ If we utilize the **SO Sharepoint wiki to house our content**, it will be easier
 * SOs report that it is easy to find the content
 
 
-# Testing goals and methods
+## Testing goals and methods
 
-## From 18F colleagues: 
+### From 18F colleagues: 
 **We want to learn:** are these the most important indicators? What’s missing? What should be cut?
 **Method 1:**Early focused feedback sessions with 18F SMEs
 Send relevant content to folks in advance for review with the following questions: 
@@ -42,11 +42,11 @@ Capture:
 Hold 1hr sessions with SME groups to discuss 
 
 
-## From Nick & Liz: 
+### From Nick & Liz: 
 **We want to learn:** do they feel comfortable putting these forward as the most important signals for SOs to watch for? What feels missing? Does anything feel extraneous?
 **Method:** Regular Tuesday + Thursday collaboration sessions 
 
-## From SOs: 
+### From SOs: 
 **We want to learn:**
 * Do these line up with how they think of success? What feels missing? What feels new/unexpected?
 * Do they feel like they have visibility into each of these? (if no, where are the biggest or most common gaps?)
@@ -65,7 +65,7 @@ Hold 1hr sessions with SME groups to discuss
 
 **Method B:** Survey to capture baselines for hypothesis metrics  
 
-## From States + SOs: 
+### From States + SOs: 
 **We want to learn:** What kind of processes changes would be necessary on both sides for SOs to meaningfully have visibility into these indicators on state projects?
 * To states & SOs, does this feel like a welcome change, or added burden?
 * What are the unintended consequences?
@@ -73,7 +73,7 @@ Hold 1hr sessions with SME groups to discuss
 **Method:** Pilots to test the rubric in context of SO + state interactions 
 * Same pilots as above
 
-# Order of operations
+## Order of operations
 
 | Projected Dates | On rubric development | On pilot setup  | 
 | ----------- | ----------- | ----------- |
