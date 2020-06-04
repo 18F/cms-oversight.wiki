@@ -1,11 +1,3 @@
-## Major goals of health work overall
-
-**Consistency** - creating consistency in expectations across SOs in how states are assessed
-
-**Confidence** - building SOs’ confidence in their state’s work & their capacity to assess/support it
-
-**Capturing** - capturing these assessments to make health information visible across SOs/states
-
 ## Hypotheses we're testing
 
 We believe that providing concrete examples of the signals that would qualify for a "red," "yellow," or "green" health status:
