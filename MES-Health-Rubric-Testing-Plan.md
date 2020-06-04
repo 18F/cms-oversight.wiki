@@ -6,22 +6,33 @@
 
 **Capturing** - capturing these assessments to make health information visible across SOs/states
 
-## Our hypotheses
+## Hypotheses we're testing
 
-If **SOs have a rubric** that outlines what red/yellow/green looks like when it comes to IT improvement efforts, **they will be able to identify where a state needs more support and what support is needed**. We will know this is true when: 
-* SOs report they are better able to identify potential issues in a timely way and intervene appropriately
-* SOs report they know more about whether states are able to deliver on intended outcomes 
-States report more clarity in CMS’s expectations
+We believe that providing concrete examples of the signals that would qualify for a "red," "yellow," or "green" health status:
+- will **help State Officers know what to look for** when assessing organizational and system health, and
+- will **provide clarity to states about how CMS will be evaluating them**.
 
-If we **organize the rubric content by visibility points** SOs have into what is happening in a state, the * rubric will be more actionable and fit more effectively into their workflow. We will know this is true when SOs report:
-* Referencing the rubric in their day-to-day interactions with states
-it is easy to find the questions they need, when they need them 
+We'll know we're on the right track when: 
+- State Officers are able to identify potential issues early enough for the state to adjust course without significant challenges. 
+- States report more clarity on CMS’s expectations.
 
-If we **have a core set of questions that span visibility points**, it will be easier for SOs to **know what to look for no matter what scenario they are in**. We will know this is true when:
-* SOs can explain the core questions
+***
 
-If we utilize the **SO Sharepoint wiki to house our content**, it will be easier for SOs to find the rubric and resources. We will know this is true when:
-* SOs report that it is easy to find the content
+We believe that organizing the specific rubrics/assessment guides by "visibility points" (i.e., the points at which State Officers will naturally have visibility into a state's progress) will:
+- make the rubric more actionable and will **help State Officers integrate the rubric into their workflow** more easily. 
+
+We'll know we're on the right track when: 
+- State Officers reference the rubric in their day-to-day interactions with states.
+- State Officers find it easy to find the questions they need, when they need them. 
+
+***
+
+We believe that having a core set of health indicators that span visibility points will:
+- **help State Officers know what to look for no matter what scenario they are in**. 
+
+We'll know we're on the right track when:
+- State Officers can recite the core health indicators from memory and explain how they evaluated them in their last interaction with their state.
+
 
 
 ## Testing goals and methods
