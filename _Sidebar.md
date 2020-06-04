@@ -1,6 +1,6 @@
 ### Product framing
 
-- [Overall vision & goals](https://github.com/18F/cms-oversight/wiki/About-the-MES-Health-Tracker)
+- [Overall vision & goals](https://github.com/18F/cms-oversight/wiki/About-the-MES-health-framework)
 - User needs & pain points
 - MES Health Tracker hypotheses
 - MES Health Rubric hypotheses
