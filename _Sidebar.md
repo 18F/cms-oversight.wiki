@@ -1,4 +1,4 @@
-### Product framing
+### About the framework
 
 - [Overall vision & goals](https://github.com/18F/cms-oversight/wiki/About-the-MES-health-framework)
 - User needs & pain points
