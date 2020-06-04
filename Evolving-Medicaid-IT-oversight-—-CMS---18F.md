@@ -1,7 +1,4 @@
-# Welcome to the cms-oversight wiki!
-
-
-##  About the engagement
+##  About this engagement
 18F is working with CMS to improve the Medicaid IT oversight process, with the goal of driving better project outcomes at the state level.
 
 Success for this project is improved insight for State Officers into the health of state Medicaid Enterprise Systems. Ultimately, we believe understanding the health of system components and the efforts to improve them will enable:
