@@ -31,14 +31,15 @@ We'll know we're on the right track when:
 
 ### From 18F colleagues: 
 **We want to learn:** are these the most important indicators? What’s missing? What should be cut?
-**Method 1:**Early focused feedback sessions with 18F SMEs
+
+**Method A:** Early focused feedback sessions with 18F SMEs
 Send relevant content to folks in advance for review with the following questions: 
 * Are the things we pulled out the most critical things? What’s missing? What feels not that important?
 * If you had to single out the top ~5 things that would have the most impact on success, what would they be?
 * Do any of the proposals have negative consequences we should consider? What are they? Are they enough to reconsider the proposal? 
 Hold 1hr sessions with individual SMEs to discuss 
 
-**Method 1:** Later draft larger group feedback sessions
+**Method B:** Later draft larger group feedback sessions
 Capture: 
 * Do these feel aligned with 18F’s current best practices? 
 * Do any of the proposals have negative consequences we should consider? What are they? Are they enough to reconsider the proposal? 
@@ -47,6 +48,7 @@ Hold 1hr sessions with SME groups to discuss
 
 ### From Nick & Liz: 
 **We want to learn:** do they feel comfortable putting these forward as the most important signals for SOs to watch for? What feels missing? Does anything feel extraneous?
+
 **Method:** Regular Tuesday + Thursday collaboration sessions 
 
 ### From SOs: 
@@ -73,6 +75,7 @@ Hold 1hr sessions with SME groups to discuss
 * To states & SOs, does this feel like a welcome change, or added burden?
 * What are the unintended consequences?
 * What supplemental resources & infrastructure would need to be in place for this to be scaled out more widely?
+
 **Method:** Pilots to test the rubric in context of SO + state interactions 
 * Same pilots as above
 
